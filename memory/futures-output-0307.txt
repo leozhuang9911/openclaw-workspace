@@ -1,0 +1,27 @@
+﻿============================================================
+FUTURES ARBITRAGE MONITORING REPORT
+Generated: 2026-03-18 03:08:02 (Asia/Shanghai)
+============================================================
+
+BASIS ARBITRAGE (Spot vs Futures)
+------------------------------------------------------------
+Rebar: Spot=3650 | Futures=3580 | Basis=70 (1.96%) | Signal: Neutral
+Iron Ore: Spot=820 | Futures=785 | Basis=35 (4.46%) | Signal: Long Basis
+HRC: Spot=3750 | Futures=3680 | Basis=70 (1.90%) | Signal: Neutral
+Soymeal: Spot=2950 | Futures=2880 | Basis=70 (2.43%) | Signal: Neutral
+Soybean Oil: Spot=7800 | Futures=7650 | Basis=150 (1.96%) | Signal: Neutral
+
+CALENDAR SPREAD ANALYSIS
+------------------------------------------------------------
+
+STRATEGY RECOMMENDATIONS
+------------------------------------------------------------
+  * Iron Ore: Long Basis (basis ratio 4.46%)
+
+RISK WARNINGS:
+  * Consider transaction costs (fees, slippage)
+  * Calendar spread: watch for contract rollover risk
+  * Cross-exchange: monitor FX rate fluctuations
+  * Data for reference only, not investment advice
+
+============================================================

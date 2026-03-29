@@ -1,0 +1,6 @@
+{"timestamp": "2026-03-16T15:13:22.357309+08:00", "trading_time": false, "soybean_price": null, "meal_price": null, "percentile": null, "signal": "非交易时间", "action": "log_only"}
+{"timestamp": "2026-03-16T15:13:35.269964+08:00", "trading_time": false, "soybean_price": 0.0, "meal_price": 0.0, "percentile": null, "signal": "非交易时间", "action": "log_only", "soybean_name": "豆一连续", "meal_name": "豆粕连续"}
+{"timestamp": "2026-03-16T15:13:48.547157+08:00", "trading_time": false, "soybean_price": 4956.0, "meal_price": 3071.0, "percentile": null, "signal": "非交易时间", "action": "log_only", "soybean_name": "豆一连续", "meal_name": "豆粕连续"}
+{"timestamp": "2026-03-16T15:14:58.896255+08:00", "trading_time": false, "soybean_price": 4956.0, "meal_price": 3071.0, "percentile": null, "signal": "非交易时间", "action": "log_only", "soybean_name": "豆一连续", "meal_name": "豆粕连续"}
+{"timestamp": "2026-03-16T15:15:51.187244+08:00", "trading_time": false, "soybean_price": 4956.0, "meal_price": 3071.0, "percentile": null, "signal": "非交易时间", "action": "log_only", "soybean_name": "豆一连续", "meal_name": "豆粕连续"}
+{"timestamp": "2026-03-16T17:13:14.250031+08:00", "trading_time": false, "soybean_price": 4956.0, "meal_price": 3071.0, "percentile": null, "signal": "非交易时间", "action": "log_only", "soybean_name": "豆一连续", "meal_name": "豆粕连续"}

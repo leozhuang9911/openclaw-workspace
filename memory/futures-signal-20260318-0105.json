@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-03-18 01:05:54",
+  "signals": [
+    {
+      "symbol": "M",
+      "name": "M",
+      "price": 3340.0,
+      "percentile": 67.86,
+      "change_pct": -2.9,
+      "signal": "观望"
+    },
+    {
+      "symbol": "Y",
+      "name": "Y",
+      "price": 7840.0,
+      "percentile": 68.68,
+      "change_pct": -0.72,
+      "signal": "观望"
+    },
+    {
+      "symbol": "P",
+      "name": "P",
+      "price": 7960.0,
+      "percentile": 79.73,
+      "change_pct": 1.65,
+      "signal": "观望"
+    },
+    {
+      "symbol": "I",
+      "name": "I",
+      "price": 892.11,
+      "percentile": 73.75,
+      "change_pct": -1.84,
+      "signal": "观望"
+    },
+    {
+      "symbol": "C",
+      "name": "C",
+      "price": 2298.57,
+      "percentile": 66.98,
+      "change_pct": -0.76,
+      "signal": "观望"
+    },
+    {
+      "symbol": "A",
+      "name": "A",
+      "price": 4730.0,
+      "percentile": 80.04,
+      "change_pct": 2.88,
+      "signal": "做空信号"
+    },
+    {
+      "symbol": "JD",
+      "name": "JD",
+      "price": 3455.0,
+      "percentile": 37.49,
+      "change_pct": 1.48,
+      "signal": "观望"
+    },
+    {
+      "symbol": "L",
+      "name": "L",
+      "price": 8407.14,
+      "percentile": 44.87,
+      "change_pct": 0.33,
+      "signal": "观望"
+    }
+  ],
+  "telegram_message": "📈 期货套利信号 - 2026-03-18 01:05:54\n\n⚠️ 交易信号:\n🔴 A A: 做空信号 (百分位 80.04%)\n\n监控品种数：8"
+}

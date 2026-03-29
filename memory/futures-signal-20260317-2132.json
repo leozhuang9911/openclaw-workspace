@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-03-17 21:32:54",
+  "signals": [
+    {
+      "symbol": "M",
+      "name": "M",
+      "price": 3340.0,
+      "percentile": 28.17,
+      "change_pct": -0.77,
+      "signal": "观望"
+    },
+    {
+      "symbol": "Y",
+      "name": "Y",
+      "price": 7840.0,
+      "percentile": 34.9,
+      "change_pct": 2.3,
+      "signal": "观望"
+    },
+    {
+      "symbol": "P",
+      "name": "P",
+      "price": 7960.0,
+      "percentile": 71.47,
+      "change_pct": 0.46,
+      "signal": "观望"
+    },
+    {
+      "symbol": "I",
+      "name": "I",
+      "price": 892.11,
+      "percentile": 24.49,
+      "change_pct": -0.01,
+      "signal": "观望"
+    },
+    {
+      "symbol": "C",
+      "name": "C",
+      "price": 2298.57,
+      "percentile": 46.08,
+      "change_pct": -1.18,
+      "signal": "观望"
+    },
+    {
+      "symbol": "A",
+      "name": "A",
+      "price": 4730.0,
+      "percentile": 57.52,
+      "change_pct": 0.87,
+      "signal": "观望"
+    },
+    {
+      "symbol": "JD",
+      "name": "JD",
+      "price": 3455.0,
+      "percentile": 27.86,
+      "change_pct": -0.52,
+      "signal": "观望"
+    },
+    {
+      "symbol": "L",
+      "name": "L",
+      "price": 8407.14,
+      "percentile": 48.51,
+      "change_pct": -0.7,
+      "signal": "观望"
+    }
+  ],
+  "telegram_message": "📈 期货套利信号 - 2026-03-17 21:32:54\n\n😐 暂无明显交易信号，市场处于震荡区间\n\n监控品种数：8"
+}

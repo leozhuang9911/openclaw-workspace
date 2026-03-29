@@ -1,0 +1,6 @@
+{
+  "status": "silent",
+  "time": "2026-03-16 12:42:19",
+  "reason": "非交易时间 (12:42 不在交易时段内)",
+  "next_check": "next_trading_session"
+}

@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-03-17 13:51:43",
+  "signals": [
+    {
+      "symbol": "M",
+      "name": "M",
+      "price": 3340.0,
+      "percentile": 45.02,
+      "change_pct": 2.38,
+      "signal": "观望"
+    },
+    {
+      "symbol": "Y",
+      "name": "Y",
+      "price": 7840.0,
+      "percentile": 37.38,
+      "change_pct": -1.27,
+      "signal": "观望"
+    },
+    {
+      "symbol": "P",
+      "name": "P",
+      "price": 7960.0,
+      "percentile": 75.79,
+      "change_pct": 0.13,
+      "signal": "观望"
+    },
+    {
+      "symbol": "I",
+      "name": "I",
+      "price": 892.11,
+      "percentile": 46.53,
+      "change_pct": -1.85,
+      "signal": "观望"
+    },
+    {
+      "symbol": "C",
+      "name": "C",
+      "price": 2298.57,
+      "percentile": 34.49,
+      "change_pct": -0.91,
+      "signal": "观望"
+    },
+    {
+      "symbol": "A",
+      "name": "A",
+      "price": 4730.0,
+      "percentile": 43.23,
+      "change_pct": -1.17,
+      "signal": "观望"
+    },
+    {
+      "symbol": "JD",
+      "name": "JD",
+      "price": 3455.0,
+      "percentile": 16.44,
+      "change_pct": -2.84,
+      "signal": "做多信号"
+    },
+    {
+      "symbol": "L",
+      "name": "L",
+      "price": 8407.14,
+      "percentile": 52.11,
+      "change_pct": -1.36,
+      "signal": "观望"
+    }
+  ],
+  "telegram_message": "📈 期货套利信号 - 2026-03-17 13:51:43\n\n⚠️ 交易信号:\n🟢 JD JD: 做多信号 (百分位 16.44%)\n\n监控品种数：8"
+}
